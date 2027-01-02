@@ -131,3 +131,4 @@ ul.plain{margin:12px 0 0;padding-left:18px;color:var(--muted);font-size:.98rem}u
 .contact{background:linear-gradient(150deg,var(--surface),color-mix(in srgb,var(--tint) 60%,var(--surface)))}
 @media(max-width:900px){.chip.c1{left:auto;right:-10px;top:12px}.chip.c2{left:8px;bottom:22px}}
 @media(max-width:480px){.timeline{padding-left:24px}.timeline .job::before{left:-25px}.timeline::before{left:3px}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:12px 0 24px}.shots figure{margin:0}.shots img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px}.shots figcaption{color:var(--muted);font-size:.9rem;margin-top:6px}

@@ -6,4 +6,6 @@
 - Removed the outdated Akshit_Thakkar.pdf and the two unused Profile_Photo files.
 
 # Not done
-Domino's security fixes, READMEs, CI, screenshots, project images, browser testing at each width.
+Project project images, browser testing at each width.
+
+Screenshots: frontend sign-in and API docs, captured from the local code. No upload or chat-answer shots yet.
